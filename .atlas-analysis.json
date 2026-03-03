@@ -1,0 +1,157 @@
+{
+  "projectType": "saas",
+  "projectName": "Claudex",
+  "projectDescription": "Self-hosted Claude Code workspace with multi-provider LLM routing, sandboxed execution, and a full web IDE.",
+  "theme": "aspen",
+  "primaryColor": "#8B5CF6",
+  "lightColor": "#A78BFA",
+  "darkColor": "#6D28D9",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/workspaces",
+              "concepts/sandboxes",
+              "concepts/providers",
+              "concepts/anthropic-bridge"
+            ]
+          },
+          {
+            "group": "Deployment",
+            "pages": [
+              "deployment/web",
+              "deployment/desktop",
+              "deployment/docker",
+              "deployment/coolify"
+            ]
+          },
+          {
+            "group": "Features",
+            "pages": [
+              "features/chat-interface",
+              "features/code-editor",
+              "features/terminal",
+              "features/vnc"
+            ]
+          },
+          {
+            "group": "Providers",
+            "pages": [
+              "providers/anthropic",
+              "providers/openai",
+              "providers/github-copilot",
+              "providers/openrouter",
+              "providers/custom"
+            ]
+          },
+          {
+            "group": "Extensions",
+            "pages": [
+              "extensions/mcp-servers",
+              "extensions/skills",
+              "extensions/agents",
+              "extensions/slash-commands",
+              "extensions/marketplace"
+            ]
+          },
+          {
+            "group": "Advanced",
+            "pages": [
+              "advanced/checkpoints",
+              "advanced/forking",
+              "advanced/scheduler",
+              "advanced/streaming"
+            ]
+          },
+          {
+            "group": "Configuration",
+            "pages": [
+              "configuration/environment-variables",
+              "configuration/providers-setup",
+              "configuration/sandbox-settings",
+              "configuration/storage"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "api/overview",
+              "api/authentication"
+            ]
+          },
+          {
+            "group": "Endpoints",
+            "pages": [
+              "api/workspaces",
+              "api/chats",
+              "api/messages",
+              "api/sandbox",
+              "api/providers",
+              "api/agents",
+              "api/skills",
+              "api/commands",
+              "api/mcp-servers",
+              "api/marketplace"
+            ]
+          },
+          {
+            "group": "WebSocket",
+            "pages": [
+              "api/websocket",
+              "api/streaming"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Claude Code-native chat execution through claude-agent-sdk",
+    "Multi-provider LLM routing (Anthropic, OpenAI, GitHub Copilot, OpenRouter, custom)",
+    "Anthropic Bridge for non-Anthropic providers",
+    "Workspace-based project organization with isolated sandboxes",
+    "Built-in code editor (Monaco), terminal, and VNC access",
+    "MCP servers, custom skills, agents, and slash commands",
+    "Checkpoint restore and chat forking",
+    "Streaming architecture with SSE",
+    "Docker and host sandbox providers",
+    "Plugin marketplace",
+    "Recurring task scheduler",
+    "Web and desktop (Tauri) deployment modes"
+  ],
+  "publicApiSurface": [
+    "POST /api/v1/workspaces - Create workspace",
+    "GET /api/v1/workspaces - List workspaces",
+    "POST /api/v1/workspaces/{id}/chats - Create chat",
+    "GET /api/v1/chats/{id} - Get chat",
+    "POST /api/v1/chats/{id}/messages - Send message",
+    "GET /api/v1/chats/{id}/stream - Stream chat events",
+    "POST /api/v1/sandbox/execute - Execute sandbox command",
+    "GET /api/v1/sandbox/files - List sandbox files",
+    "POST /api/v1/providers - Configure provider",
+    "GET /api/v1/providers - List providers",
+    "POST /api/v1/agents - Create custom agent",
+    "POST /api/v1/skills - Create custom skill",
+    "POST /api/v1/commands - Create slash command",
+    "GET /api/v1/marketplace/plugins - List marketplace plugins",
+    "POST /api/v1/mcps - Configure MCP server",
+    "WS /ws/chat/{chat_id} - WebSocket chat connection"
+  ]
+}
